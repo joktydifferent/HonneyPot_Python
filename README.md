@@ -9,6 +9,7 @@ Usa socket.AF_INET + socket.SOCK_STREAM → TCP estándar
 server.listen(5) → cola de hasta 5 conexiones pendientes
 El banner SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.5\r\n es el saludo real que usaría un servidor SSH legítimo
 Solo captura los primeros 1024 bytes del cliente, que en un handshake SSH real sería el identificador del cliente
+
 Limitaciones del script actual:
 Es single-threaded: si llega una segunda conexión mientras procesa la primera espera
 No guarda logs en archivo todo va a la terminal
